@@ -1,0 +1,4 @@
+/dist/
+/schema-diff
+/mariadb-schema-diff-vi
+*.test
